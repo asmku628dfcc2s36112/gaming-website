@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PowerPlay Gaming</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">PP</div>
+        <div>
+          <h1>PowerPlay</h1>
+          <p>Next-level gaming hub</p>
+        </div>
+      </div>
+      <nav class="site-nav">
+        <a href="#features">Features</a>
+        <a href="#showcase">Showcase</a>
+        <a href="#games">Games</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <div>
+          <p class="eyebrow">Welcome to the arena</p>
+          <h2>Experience gaming like never before</h2>
+          <p>Browse curated titles, join tournaments, and stay ahead with the latest gaming news — all in one stylish portal.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#games">Explore Games</a>
+            <a class="btn btn-secondary" href="#contact">Join Now</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="game-card">
+            <span>Live Match</span>
+            <h3>Cyber Siege</h3>
+            <p>Ranked multiplayer action with real-time stats and leaderboard push.</p>
+          </div>
+        </div>
+      </div>
+      <div class="hero-banner">
+        <div>
+          <span>Featured Tournament</span>
+          <h3>Champions Cup</h3>
+          <p>Join the weekend challenge and win exclusive rewards.</p>
+        </div>
+        <div class="hero-banner-tag">Live now</div>
+      </div>
+    </section>
+
+    <section class="section features" id="features">
+      <div class="container">
+        <div class="section-header">
+          <h2>Features</h2>
+          <p>Everything you need for a sleek gaming experience.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Game Library</h3>
+            <p>Discover curated titles across genres with immersive previews.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Tournament Zone</h3>
+            <p>Compete in challenges, climb leaderboards, and earn rewards.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Community Hub</h3>
+            <p>Stay connected with gamers, share highlights, and squad up fast.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section banners" id="banners">
+      <div class="container">
+        <div class="section-header">
+          <h2>Event Banners</h2>
+          <p>Highlight your latest campaigns with bold visual banners.</p>
+        </div>
+        <div class="banner-grid">
+          <article class="banner-card banner-card-blue">
+            <h3>Fortress Prime</h3><p>Build, defend, and launch strategic raids across customizable strongholds.</p>
+          </article>
+          <article class="banner-card banner-card-purple">
+            <h3>New Drop</h3>
+            <p>Unlock the latest skins and weapons in this weekend's launch event.</p>
+          </article>
+          <article class="banner-card banner-card-teal">
+            <h3>Squad Rush</h3>
+            <p>Team up with friends for fast-paced matches and bonus XP.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section games" id="games">
+      <div class="container">
+        <div class="section-header">
+          <h2>Top Picks</h2>
+          <p>Games selected for action, strategy, and epic visuals.</p>
+        </div>
+        <div class="game-grid">
+          <article class="game-tile">
+            <div class="game-container">
+              <canvas id="neonGame" width="280" height="180"></canvas>
+              <div class="game-info">
+                <p>Score: <span id="neonScore">0</span></p>
+              </div>
+            </div>
+            <h3>Neon Drift</h3>
+            <p>High-speed racer with neon tracks and pulse-pounding sound.</p>
+          </article>
+          <article class="game-tile">
+            <div class="game-container">
+              <div id="shadowGame" class="shadow-game">
+                <div class="enemy"></div>
+              </div>
+              <div class="game-info">
+                <p>Clicks: <span id="shadowClicks">0</span>/5</p>
+              </div>
+            </div>
+            <h3>Shadow Outpost</h3>
+            <p>Stealth tactics meet cinematic storytelling in dark terrain.</p>
+          </article>
+          <article class="game-tile">
+            <div class="game-container">
+              <div id="arenaGame" class="arena-game">
+                <div id="target" class="target"></div>
+              </div>
+              <div class="game-info">
+                <p>Hits: <span id="arenaHits">0</span></p>
+              </div>
+            </div>
+            <h3>Arena Legends</h3>
+            <p>Battle royale with team play, power-ups, and ranked seasons.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section showcase" id="showcase">
+      <div class="container">
+        <div class="section-header">
+          <h2>Game Showcase</h2>
+          <p>Custom game concepts built for immersive style and gameplay.</p>
+        </div>
+        <div class="showcase-grid">
+          <article class="showcase-card">
+            <img src="images/Nova_Runner.jpeg" alt="Nova Runner" class="card-art">
+            <h3>Nova Runner</h3>
+            <p>A futuristic endless runner with dynamic environments and power surge boosts.</p>
+          </article>
+          <article class="showcase-card">
+            <img src="images/Fortress_Prime.jpeg" alt="Fortress Prime" class="card-art">
+            <h3>Fortress Prime</h3>
+            <p>Build, defend, and launch strategic raids across customizable strongholds.</p>
+          </article>
+          <article class="showcase-card">
+            <img src="images/Quantum_Strike.jpeg" alt="Quantum Strike" class="card-art">
+            <h3>Quantum Strike</h3>
+            <p>A fast-paced arena shooter with teleportation, tactical loadouts, and ranked play.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <h2>Image Gallery</h2>
+          <p>Explore the game images.</p>
+        </div>
+        <div class="gallery-grid">
+          <img src="images/Arena_Legends" alt="Arena Legends">
+          <img src="images/Neon_Drift" alt="Neon Drift">
+          <img src="images/Shadow_Outpost" alt="Shadow Outpost">
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-card">
+        <div>
+          <h2>Ready to play?</h2>
+          <p>Get started with the ultimate gaming portal. No installs, just pure style.</p>
+        </div>
+        <a class="btn btn-primary" href="#">Join the squad</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 PowerPlay Gaming. Built with HTML & CSS.</p>
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#games">Games</a>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
